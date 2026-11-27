@@ -1,0 +1,29 @@
+FN – WEBSITE ATUALIZADO
+========================
+
+FICHEIROS
+- index.html: página pública
+- styles.css: estilos e adaptação a telemóveis
+- script.js: menu e pequenos comportamentos
+- admin.html: painel administrativo de demonstração
+- assets/fn-logo.png: logótipo FN
+
+COMO TESTAR NO COMPUTADOR
+Abra index.html num navegador.
+
+COMO PUBLICAR NO GITHUB / NETLIFY
+1. Extraia o ZIP.
+2. Carregue o conteúdo da pasta FN_Website_Atualizado para a raiz do repositório GitHub.
+3. Confirme que index.html fica na raiz, e não dentro de uma segunda pasta.
+4. No Netlify, ligue o repositório GitHub ou faça deploy da pasta extraída.
+
+PAINEL ADMINISTRATIVO
+Abra /admin.html. Palavra-passe de demonstração: FN2026.
+ATENÇÃO: por ser um website estático, esta demonstração guarda dados apenas no navegador e dispositivo usados. A palavra-passe está visível no código e não é segurança real. Não usar para dados confidenciais.
+Para que o administrador altere imagens e textos e todos os visitantes vejam as alterações, é necessário configurar CMS/backend com autenticação segura (por exemplo, Supabase ou um CMS compatível). Este pacote ainda não inclui esse serviço.
+
+CONTACTO
+WhatsApp: +244 957 412 325
+
+NOTA
+Este pacote é uma nova versão reconstruída com base nos requisitos e preços anteriormente definidos. Não é uma cópia binária do ZIP antigo.
